@@ -1,0 +1,12 @@
+/target/
+**/target/
+.claude/
+*.onion/
+
+# Generated Tor keys - don't commit private keys
+**/hs_ed25519_secret_key
+**/hs_ed25519_public_key
+**/hostname
+
+# IDE
+.idea/
