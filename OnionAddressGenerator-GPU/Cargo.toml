@@ -1,0 +1,21 @@
+[package]
+name = "OnionAddressGenerator-GPU"
+version = "0.1.0"
+edition = "2021"
+description = "GPU-accelerated Tor v3 vanity onion address generator (OpenCL)"
+
+[dependencies]
+clap = { version = "4", features = ["derive"] }
+sha2 = "0.10"
+sha3 = "0.10"
+rand = "0.8"
+data-encoding = "2"
+curve25519-dalek = { version = "4", features = ["alloc"] }
+opencl3 = "0.9"
+
+[profile.release]
+opt-level = 3
+lto = "fat"
+codegen-units = 1
+panic = "abort"
+strip = "symbols"
